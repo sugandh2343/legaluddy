@@ -1,0 +1,72 @@
+import type { Lawyer } from "./types";
+
+export const legalNeeds = [
+  { icon: "HouseLine", label: "Property & Rent", detail: "Agreements, disputes and registry" },
+  { icon: "UsersThree", label: "Family Matters", detail: "Divorce, custody and maintenance" },
+  { icon: "Briefcase", label: "Employment", detail: "Workplace and labour concerns" },
+  { icon: "ShieldCheck", label: "Cyber Crime", detail: "Fraud, harassment and data theft" },
+  { icon: "FileText", label: "Legal Documents", detail: "Affidavits, notices and drafting" },
+  { icon: "Gavel", label: "Criminal Matters", detail: "FIR, bail and representation" },
+];
+
+export const lawyers: Lawyer[] = [
+  {
+    id: "lwr_001",
+    name: "Adv. Aditi Srivastava",
+    initials: "AS",
+    title: "Property & Civil Law Specialist",
+    experience: 12,
+    rating: 4.9,
+    reviews: 127,
+    court: "Allahabad High Court, Lucknow Bench",
+    location: "Gomti Nagar, Lucknow",
+    languages: ["Hindi", "English"],
+    specializations: ["Property Law", "Rent Agreements", "Civil Disputes"],
+    fee: 799,
+    nextAvailable: "Today, 4:30 PM",
+    verified: true,
+    autoAccept: true,
+    accent: "#FFD86F",
+  },
+  {
+    id: "lwr_002",
+    name: "Adv. Raghav Verma",
+    initials: "RV",
+    title: "High Court & Criminal Lawyer",
+    experience: 9,
+    rating: 4.8,
+    reviews: 94,
+    court: "Allahabad High Court, Lucknow Bench",
+    location: "Hazratganj, Lucknow",
+    languages: ["Hindi", "English", "Urdu"],
+    specializations: ["Criminal Law", "Bail", "Cyber Crime"],
+    fee: 999,
+    nextAvailable: "Tomorrow, 10:00 AM",
+    verified: true,
+    autoAccept: false,
+    accent: "#FF9BAB",
+  },
+  {
+    id: "lwr_003",
+    name: "Adv. Meera Tandon",
+    initials: "MT",
+    title: "Family & Matrimonial Lawyer",
+    experience: 15,
+    rating: 4.9,
+    reviews: 182,
+    court: "Family Court, Lucknow",
+    location: "Aliganj, Lucknow",
+    languages: ["Hindi", "English"],
+    specializations: ["Family Law", "Divorce", "Child Custody"],
+    fee: 899,
+    nextAvailable: "Today, 6:00 PM",
+    verified: true,
+    autoAccept: true,
+    accent: "#A9D7FF",
+  },
+];
+
+export const testimonials = [
+  { quote: "The assistant understood my issue and connected me with the right lawyer in minutes.", name: "Prateek S.", matter: "Property consultation" },
+  { quote: "Clear pricing, no awkward calls, and my rent agreement was ready the next day.", name: "Nisha A.", matter: "Rent agreement" },
+];
